@@ -135,6 +135,19 @@ try {
 
 * 三元運算子: (條件式) ? A : B
 
+* 函數宣告 (Function declaration)
+先來看看函數的宣告語法：
+
+```
+function functionName(parameter1, parameter2, ...)   // () 中指定這個函數的參數，可以用逗點分隔。
+{
+    // statements
+
+    // return value;
+}
+```
+
+
 ***
 
 參考閱讀:
