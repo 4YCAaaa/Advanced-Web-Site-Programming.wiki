@@ -1,4 +1,4 @@
-# Deno
+# Deno ── Crawler & Fileserver & Oak
 
 * Deno的特色:
 
@@ -22,7 +22,14 @@
 curl https://www.example.com   // 爬蟲指令->發出GET請求
 ```
 
-* oak:
+* Fileserver :
+```
+reqServer.js
+JSON.stringify(Object.fromEntries(ctx.request.headers))  //物件變成字串&把東西變回物件
+
+```
+
+* Oak :
 ```js
 const app = new Application()
 
@@ -52,4 +59,9 @@ app.use(hello)  //app.use(回應函數)
 await可以參考 : [同步與非同步的一切](https://medium.com/itsems-frontend/javascript-callback-function-993abc2c0b42)
 ```
 await app.listen({ port: 8000 });  //這行才是真正連到伺服器
+```
+oakInfo : [Deno 几种常用的传参方式](https://zhuanlan.zhihu.com/p/147776578)
+
+```js
+console.log('cwd=', Deno.cwd())  //Deno.cwd():取得目前的資料夾
 ```
