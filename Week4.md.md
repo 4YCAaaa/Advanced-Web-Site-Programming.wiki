@@ -40,7 +40,10 @@ export function layout(title, content)  //把CSS模板固定下來
 
 ---
 
+//注意要使用的地方
+
 .get('/post/new', add)  //參數會放在網址(網址會變很長一串)
-post('/post', create);  //參數會放在內文中傳遞
+
+.post('/post', create);  //參數會放在內文(body)中傳遞
 
 ```
