@@ -10,3 +10,5 @@
   * delet
   * post
 
+* 輸出型式:如果.JS要轉成.HTML 可以用 deno run ~.js > ~.html
+
