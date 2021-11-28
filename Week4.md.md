@@ -31,4 +31,16 @@ console.log('m=', m)
 
 [正则表达式 - 教程](https://www.runoob.com/regexp/regexp-tutorial.html)
 
+
 ***
+
+```js
+
+export function layout(title, content)  //把CSS模板固定下來
+
+---
+
+.get('/post/new', add)  //參數會放在網址(網址會變很長一串)
+post('/post', create);  //參數會放在內文中傳遞
+
+```
