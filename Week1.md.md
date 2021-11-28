@@ -1,5 +1,4 @@
 # JavaScript的閱讀筆記
-由於JavaScript在暑假中差不多還給老師了XD，所以網站設計筆記決定從再次複習JavaScript開始，熟習語法跟喚起程式邏輯後，再繼續學習本學期的網站設計進階。
 ---
 
 ### 一些JavaScript的暖身與複習
@@ -147,6 +146,31 @@ function functionName(parameter1, parameter2, ...)   // () 中指定這個函數
 }
 ```
 
+* 主要宣告方式有三種，分別是 const 、 let 、 var :
+  * const 通常用於宣告永恆不變的數值（識別值），e.g. PI=3.14... 有不可改變的特性。
+  * var 宣告一個變數，同時可以非強制性地賦予一初始值或是重複的進行賦值，使用 function 作為界線。
+  * let 用於宣告一個「只作用在當前區塊的變數」，初始值可選擇性的設定&可以讓我們對其宣告的變數重新賦值，以 block 作為其作用區。
+
+* console : 印出 
+* log : 紀錄
+* readTextFileSync:Sync效率較差，盡可能不要使用
+* await Deno.readTextFile:可以不使用Sync，但前面要加上await
+
+* 物件導向:把東西裝起來，有點像表格屬性大家共用，然後以屬性做模板，各自做增減內容
+```JS  //程式區碼加上JS，程式會出現顏色
+class Person {
+  constructor(name, age) {
+    this.name = name
+    this.age = age
+    this.friends = ['snoopy', 'garfield']
+  }
+}
+
+var p1 = new Person('ccc', 52)
+console.log(p1)
+console.log(JSON.stringify(p1))
+```
+![](https://i.imgur.com/BqcUZK5.png)
 
 ***
 
