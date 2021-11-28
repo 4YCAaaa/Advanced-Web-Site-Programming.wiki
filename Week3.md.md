@@ -1,4 +1,4 @@
-# Deno ── TypeScript & Router
+# Deno ── TypeScript & Router & Chain syntax
 
 * TypeScript : JavaScript加上型態
 
@@ -47,7 +47,8 @@ app.use('/', router);
 // ---- 啟動伺服器 ----
 app.listen(port);
 
-//將路由套用至應用程式時，可以指定路由的基礎路徑，舉例來說，如果我們將路徑指定為 /app，這樣的特性可以讓我們很方便地將不同功能的路由區分開來，分別建立不同的 Router 物件，以不同的路徑套用至應用程式中，讓程式結構模組化且更有彈性。
+//將路由套用至應用程式時，可以指定路由的基礎路徑，舉例來說，如果我們將路徑指定為 /ap。
+//這樣的特性可以讓我們很方便地將不同功能的路由區分開來，分別建立不同的 Router 物件，以不同的路徑套用至應用程式中，讓程式結構模組化且更有彈性。
 ```
 * Route Middleware : 
  [額外的一些路由設定](https://blog.gtwang.org/programming/learn-to-use-the-new-router-in-expressjs-4/)
@@ -84,5 +85,7 @@ app.use('/', router);
 ```
 
 
-* 輸出型式:如果.JS要轉成.HTML 可以用 deno run ~.js > ~.html
+* 輸出型式 : 如果.JS要轉成.HTML 可以用 deno run ~.js > ~.html
+
+* Chain syntax : [鍊式語法](http://pkuwwt.github.io/d3-tutorial-cn/chaining-methods.html)
 
