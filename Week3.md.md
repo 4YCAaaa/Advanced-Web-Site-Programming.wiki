@@ -2,7 +2,7 @@
 
 * TypeScript : JavaScript加上型態
 
-    可閱讀延伸資料 : [遠征 TypeScript・行前準備](https://ithelp.ithome.com.tw/articles/10214719)
+    延伸參考資料 : [遠征 TypeScript・行前準備](https://ithelp.ithome.com.tw/articles/10214719)
 
 * Router的method有:
   * get 
