@@ -18,3 +18,5 @@
 [重新認識 JavaScript 系列](https://ithelp.ithome.com.tw/users/20065504/ironman/1259)
 
 [JS Bin](http://jsbin.com/fuhurapivu/embed?html,css,js,console,output)
+
+[變數命名規則](https://ithelp.ithome.com.tw/articles/10213826)
