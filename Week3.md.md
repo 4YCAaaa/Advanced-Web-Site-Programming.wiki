@@ -4,14 +4,13 @@
 
     延伸參考資料 : [遠征 TypeScript・行前準備](https://ithelp.ithome.com.tw/articles/10214719)
 
-* Router的method有:
+* Router的method有 : 
   * get 
   * add
   * delet
   * post
 
-* Express Router : 
- [額外的一些路由設定](https://blog.gtwang.org/programming/learn-to-use-the-new-router-in-expressjs-4/)
+* Express Router : [額外的一些路由設定](https://blog.gtwang.org/programming/learn-to-use-the-new-router-in-expressjs-4/)  [分析 Routing](https://ithelp.ithome.com.tw/articles/10207006)
 
 ```
 // ---- 基本設定 ----
