@@ -12,3 +12,5 @@
 [Deno_book](https://github.com/ianchen0119/Deno_book/blob/master/SUMMARY.md)
 
 [Oak -- Deno 的 server 框架](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E8%AA%B2%E7%A8%8B/%E7%B6%B2%E7%AB%99%E8%A8%AD%E8%A8%88/03-oak/oak.md)
+
+[重新認識 JavaScript 系列](https://ithelp.ithome.com.tw/users/20065504/ironman/1259)
