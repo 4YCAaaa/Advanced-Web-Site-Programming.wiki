@@ -7,7 +7,7 @@
 
 ***
 
-可以看的東西們 : 
+跟課程有關的東西們 : 
 
 [Deno_book](https://github.com/ianchen0119/Deno_book/blob/master/SUMMARY.md)
 
