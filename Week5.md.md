@@ -19,3 +19,29 @@
 * 索引 (INDEX) : 常用來當作查詢條件的欄位。
 * 唯一 (UNIQUE) : 資料不能重複的欄位。  --可以接受NULL--
 
+
+* 命名特點:
+1. Python 用底線
+1. JS 用駝峰式
+1. SQL 用大寫
+
+* 原先用陣列取出，後把陣列換成選取資料庫(可以用where設定選取條件)
+
+* SMTP 預設port:25
+HTTP 預設port:80
+HTTPS 預設port:443
+
+```
+root@localhost:~/pub6# vim run1.sh
+root@localhost:~/pub6# ls
+app          _footer.md  README.md  run.sh       static
+favicon.ico  pm2run.sh   run1.sh    _sidebar.md  web
+root@localhost:~/pub6# chmod +x run1.sh      //+x 開權限給檔案
+root@localhost:~/pub6# ls
+app          _footer.md  README.md  run.sh       static
+favicon.ico  pm2run.sh   run1.sh    _sidebar.md  web
+root@localhost:~/pub6# cat pm2run.sh
+開啟: pm2 start ./run.sh -f --cron="*/30 * * * *"
+關掉使用: pm2 stop ./run.sh
+刪掉: pm2 delete 名字
+```
