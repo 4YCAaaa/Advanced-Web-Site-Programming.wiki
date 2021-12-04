@@ -2,7 +2,7 @@
 
 [SQL指令](https://www.1keydata.com/tw/sql/sqlselect.html)
 
-* SQL(Structured Query Language):是用來管理以及操作資料的語言。
+* SQL(Structured Query Language) : 是用來管理以及操作資料的語言。
 
   * 有四大語言 :
 
@@ -38,7 +38,8 @@
 3.HTTPS 預設port:443
 
 
-
+[使用 pm2 啟動 Node.js cluster 以提升效能](https://larrylu.blog/nodejs-pm2-cluster-455ffbd7671) &
+[好 pm2, 不用嗎？](https://medium.com/learn-or-die/%E5%A5%BD-pm2-%E4%B8%8D%E7%94%A8%E5%97%8E-fc7434cc8821)
 * linode + pm2 
 ```
 root@localhost:~/pub6# vim run1.sh
