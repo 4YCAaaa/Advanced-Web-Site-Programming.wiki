@@ -2,7 +2,7 @@
 * [Deno ── Crawler & Fileserver & Oak](Week2.md)
 * [Deno ── TypeScript & Router & Chain syntax](Week3.md)
 * [Regular Expression](Week4.md)
-* [SQL](Week5.md)
+* [SQL & linode + pm2](Week5.md)
 
 
 ***
