@@ -8,7 +8,7 @@
 
 ***
 
-跟課程有關的東西們 : 
+跟課程有關的資料東西們 : 
 
 [ccc110_ws](https://gitlab.com/ccc110/ws?fbclid=IwAR1B3PHZe3uA6uMT_2aaQ3EBPwyjDneYfIuvGneQLjLpLnn2e8LEqho6qVA)
 
@@ -21,3 +21,5 @@
 [JS Bin](http://jsbin.com/fuhurapivu/embed?html,css,js,console,output)
 
 [變數命名規則](https://ithelp.ithome.com.tw/articles/10213826)
+
+[Node.js終結者？青出於藍的Deno](https://tecky.io/zh_Hant/blog/Node.js%E7%B5%82%E7%B5%90%E8%80%85-%E9%9D%92%E5%87%BA%E6%96%BC%E8%97%8D%E7%9A%84Deno(%E4%B8%80)/)
