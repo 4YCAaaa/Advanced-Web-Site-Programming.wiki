@@ -1,4 +1,4 @@
-# Cookie & 　
+# Cookie & Fetch
 
 [HTTP Cookies 和 Session 使用](https://medium.com/%E9%BA%A5%E5%85%8B%E7%9A%84%E5%8D%8A%E8%B7%AF%E5%87%BA%E5%AE%B6%E7%AD%86%E8%A8%98/%E7%AD%86%E8%A8%98-http-cookie-%E5%92%8C-session-%E4%BD%BF%E7%94%A8-19bc740e49b5)
 
@@ -10,5 +10,19 @@
 
 Cookie : 屬於一種小型的文字檔案，透過加密的方式儲存在用戶端（Client Side）上的資料，瀏覽器保存以便之後相同的伺服器發送請求時附上。
 
-Session : 創建一個相對應且獨特的 ID（Session ID），在回傳的 Cookie 中一併附上。
+Session : 創建一個相對應且獨特的 ID（Session ID），在回傳的 Cookie 中附上。
 
+[MVC網站框架(六)Middleware中介軟體](https://ithelp.ithome.com.tw/articles/10187532)
+
+[何謂 Middleware？如何幫助我們建立 Express 的應用程式](https://medium.com/pierceshih/%E7%AD%86%E8%A8%98-%E4%BD%95%E8%AC%82-middleware-%E5%A6%82%E4%BD%95%E5%B9%AB%E5%8A%A9%E6%88%91%E5%80%91%E5%BB%BA%E7%AB%8B-express-%E7%9A%84%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F-19082b1d8e06)
+
+[Backend - Express](https://ithelp.ithome.com.tw/articles/10185192)
+
+* Middleware ( 中介軟體 ) : 可以接收 request 和 response 物件的一個函式。
+
+```js
+await next()   // 輪流讓middleWare執行
+```
+
+
+* Fetch
