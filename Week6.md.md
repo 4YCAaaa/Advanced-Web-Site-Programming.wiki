@@ -32,6 +32,7 @@
 ***
 
 * Session : 做登入登出的功能 不同瀏覽器有不同的session，可以讓不同用戶做使用。
+如果記在全域變數，會所有人一起增減(針對所有)，針對一個人的話要針對瀏覽器。
 
 ```
 import { Session } from "https://deno.land/x/oak_sessions/mod.ts";  //  引用
