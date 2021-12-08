@@ -13,6 +13,8 @@
 
 [AJAX介紹](https://www.w3schools.com/js/js_ajax_intro.asp)
 
+[使用 puppeteer 測試你的 AJAX 程式](https://gitlab.com/ccc110/sa/-/tree/master/se/08-verify/02-ajax/02-blogAjax)
+
 * AJAX : 把 # 作為傳遞切換路徑的方式，無需重新加載頁面即可更新網頁。
 
 ***
