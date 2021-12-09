@@ -12,6 +12,8 @@ Cookie : 屬於一種小型的文字檔案，透過加密的方式儲存在用�
 
 Session : 創建一個相對應且獨特的 ID（Session ID），在回傳的 Cookie 中附上。
 
+***
+
 [MVC網站框架(六)Middleware中介軟體](https://ithelp.ithome.com.tw/articles/10187532)
 
 [何謂 Middleware？如何幫助我們建立 Express 的應用程式](https://medium.com/pierceshih/%E7%AD%86%E8%A8%98-%E4%BD%95%E8%AC%82-middleware-%E5%A6%82%E4%BD%95%E5%B9%AB%E5%8A%A9%E6%88%91%E5%80%91%E5%BB%BA%E7%AB%8B-express-%E7%9A%84%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F-19082b1d8e06)
@@ -24,5 +26,9 @@ Session : 創建一個相對應且獨特的 ID（Session ID），在回傳的 Co
 await next()   // 輪流讓middleWare執行
 ```
 
+***
+
 
 * Fetch
+
+
