@@ -4,6 +4,7 @@
 * [Regular Expression](Week4.md)
 * [SQL & linode + pm2](Week5.md)
 * [前端 & Template & Session](Week6.md)
+* [Cookie & Middleware & Fetch](Week7.md)
 * [Crawler](Week8.md)
 
 ***
@@ -27,3 +28,7 @@
 [Webview_deno](https://github.com/webview/webview_deno)
 
 [現在的前端都在用 JavaScript「框架」？前端框架的功能與優點](https://tw.alphacamp.co/blog/why-use-front-end-framework)
+
+[Postman 工具介紹](https://www.wrpypl.com/postman.html)
+
+[ES6 入门教程- ECMAScript 6入门 - 阮一峰](https://wangdoc.com/es6/)
