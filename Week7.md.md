@@ -28,7 +28,9 @@ await next()   // 輪流讓middleWare執行
 
 ***
 
+[Fetch練習(GET和POST請求)](https://ithelp.ithome.com.tw/articles/10252941)
 
-* Fetch
+* Fetch : 送出請求。當請求成功，fetch就會回傳一個promise物件(狀態 : fulfilled)，這物件內會帶有response物件，裏面會放有我們想抓的資料。
+
 
 
