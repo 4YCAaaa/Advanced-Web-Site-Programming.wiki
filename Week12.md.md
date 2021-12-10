@@ -13,6 +13,8 @@
 
 [反向代理](https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86)
 
+[透過用戶代理偵測瀏覽器](https://developer.mozilla.org/zh-TW/docs/Web/HTTP/Browser_detection_using_the_user_agent)
+
 * 反向代理 : 伺服器根據客戶端的請求，從關聯的後端伺服器取得資源，再將資源返回，客戶端只會得知反向代理的IP位址。
 
   * 使用反向代理的好處:
@@ -42,3 +44,13 @@
 ***
 
 * 容器化 : 可讓不同的應用程式在共用 OS 上彼此隔離。
+
+***
+
+網頁安全 : 
+
+* SHA256 Hash : 雜湊算法，用在資料加密
+
+
+***
+
