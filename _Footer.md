@@ -1,11 +1,20 @@
 * [JavaScript的閱讀筆記](Week1.md) 
+
 * [Deno ── Crawler & Fileserver & Oak](Week2.md)
+
 * [Deno ── TypeScript & Router & Chain syntax](Week3.md)
+
 * [Regular Expression](Week4.md)
+
 * [SQL & linode + pm2](Week5.md)
+
 * [前端 & Template & Session](Week6.md)
+
 * [Cookie & Middleware & Fetch](Week7.md)
+
 * [Crawler](Week8.md)
+
+* [雜談 : 伺服器與流量 & 反向代理 & 網頁快取 & 微服物 & 容器化](Week12.md)
 
 ***
 
