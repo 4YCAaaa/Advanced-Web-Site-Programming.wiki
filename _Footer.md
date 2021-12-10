@@ -1,3 +1,5 @@
+# 課堂閱讀讀書筆記 _
+
 ### [JavaScript的閱讀筆記](Week1.md) 
 
 ### [Deno ── Crawler & Fileserver & Oak](Week2.md)
@@ -18,7 +20,7 @@
 
 ***
 
-跟課程有關的資料東西們 : 
+# 跟課程有關的資料們 _
 
 * [ccc110_ws](https://gitlab.com/ccc110/ws?fbclid=IwAR1B3PHZe3uA6uMT_2aaQ3EBPwyjDneYfIuvGneQLjLpLnn2e8LEqho6qVA)
 * [Deno_book](https://github.com/ianchen0119/Deno_book/blob/master/SUMMARY.md)
