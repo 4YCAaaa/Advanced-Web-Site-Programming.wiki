@@ -23,14 +23,51 @@ Session : 創建一個相對應且獨特的 ID（Session ID），在回傳的 Co
 * Middleware ( 中介軟體 ) : 可以接收 request 和 response 物件的一個函式。
 
 ```js
+
 await next()   // 輪流讓middleWare執行
+
 ```
 
 ***
 
 [Fetch練習(GET和POST請求)](https://ithelp.ithome.com.tw/articles/10252941)
 
-* Fetch : 送出請求。當請求成功，fetch就會回傳一個promise物件(狀態 : fulfilled)，這物件內會帶有response物件，裏面會放有我們想抓的資料。
+* Fetch : 送出請求。當請求成功，fetch就會回傳一個promise物件 ( state : fulfilled ) ，會放有我們想抓資料的response物件。
 
+語法:
 
+```js
 
+let promise = fetch(url, [options])  // url是要訪問的網址/options是一堆可選的参數，語法結構與Promise非常相似，同樣是用then和catch方法來處理成功和失敗的結果。
+
+```
+
+fetch傳回帶有Response物件的Promise物件 : 
+
+```js
+fetch('https://randomuser.me/api/')
+    .then((response) => {
+        console.log(response); 
+    })
+    .catch((error) => {
+        console.log(`Error: ${error}`);
+    })
+
+```
+
+Response物件中抽取我們想抓的資料 : 
+
+```js
+
+fetch('https://randomuser.me/api/')
+    .then((response) => {
+        return response.json();
+    })
+    .then( (response) => {
+        console.log(response);
+    })
+    .catch((error) => {
+        console.log(`Error: ${error}`);
+    })
+
+```
