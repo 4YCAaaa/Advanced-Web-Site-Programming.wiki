@@ -1,4 +1,4 @@
-# 雜項 : 伺服器與流量 & 反向代理 & 
+# 雜項 : 伺服器與流量 & 反向代理 & 網頁快取 & 微服物 & 容器化
 
 [如何評估網站流量需要租什麼樣規格的伺服器](https://blog.aidec.tw/post/server-needed-for-your-website)
 * 伺服器評估方式 : 
