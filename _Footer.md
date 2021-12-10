@@ -20,7 +20,7 @@
 
 ***
 
-# 跟課程有關的資料們 _
+# 跟課程有關的補充資料們 _
 
 * [ccc110_ws](https://gitlab.com/ccc110/ws?fbclid=IwAR1B3PHZe3uA6uMT_2aaQ3EBPwyjDneYfIuvGneQLjLpLnn2e8LEqho6qVA)
 * [Deno_book](https://github.com/ianchen0119/Deno_book/blob/master/SUMMARY.md)
