@@ -37,3 +37,6 @@
 * [現在的前端都在用 JavaScript「框架」？前端框架的功能與優點](https://tw.alphacamp.co/blog/why-use-front-end-framework)
 * [Postman 工具介紹](https://www.wrpypl.com/postman.html)
 * [ES6 入门教程- ECMAScript 6入门 - 阮一峰](https://wangdoc.com/es6/)
+
+***
+[網站類型](https://moredream.com.tw/%E4%BD%A0%E9%81%A9%E5%90%88%E4%BB%80%E9%BA%BC%E7%B6%B2%E7%AB%99%EF%BC%9F%E5%81%9A%E9%9B%BB%E5%95%86%E5%BF%85%E9%A0%88%E7%9F%A5%E9%81%93%E7%9A%843%E7%A8%AE%E7%B6%B2%E7%AB%99%E9%A1%9E%E5%9E%8B%EF%BC%81/)
