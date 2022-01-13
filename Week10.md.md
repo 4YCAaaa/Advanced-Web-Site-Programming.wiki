@@ -14,4 +14,6 @@
 
 ***
 
+[opensea](https://opensea.io/)
+
 NFT(Non-fungible token) : 像是一個單純的收藏品，但卻有了更多未來可能，概念類似投資藝術品或是未來預期可能會增值的物品。
