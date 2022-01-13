@@ -28,7 +28,7 @@
 
 ### [加解密實作 & dvm](Week15.md)
 
-### [PHP Error Handling　&　Open a Connection to MySQL](Week17.md)
+### [PHP Error Handling & Open a Connection to MySQL](Week17.md)
 
 ***
 
