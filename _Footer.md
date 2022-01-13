@@ -22,7 +22,7 @@
 
 ### [雜談 : 伺服器與流量 & 反向代理 & 網頁快取 & 微服物 & 容器化](Week12.md)
 
-### [PHP echo & print Statements](Week13.md)
+### [PHP echo & print Statements & Global Variables - Superglobals](Week13.md)
 
 ### [PHP Regular Expressions & PHP Forms - Required Fields](Week14.md)
 
