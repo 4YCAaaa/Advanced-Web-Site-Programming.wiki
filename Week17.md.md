@@ -92,8 +92,63 @@ echo $e->getMessage();
 
 ***
 
+[Open a Connection to MySQL](https://www.w3schools.com/php/php_mysql_connect.asp)
 
+* Open a Connection to MySQL
 
+```
 
+<?php
+$servername = "localhost";
+$username = "username";
+$password = "password";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password);
+
+// Check connection
+if ($conn->connect_error) {
+  die("Connection failed: " . $conn->connect_error);
+}
+echo "Connected successfully";
+?>
+
+```
+
+[PHP MySQL 字串連線](https://tw.godaddy.com/help/connecting-to-mysql-using-php-216)
+* PHP MySQL 範例連線字串
+
+```
+
+?php
+	//PHP 及 MySQL 範例資料庫連線語法。	
+
+	//連線至資料庫
+	
+	$hostname="your_hostname";
+	$username="your_dbusername";
+	$password="your_dbpassword";
+	$dbname="your_dbusername";
+	$usertable="your_tablename";
+	$yourfield = "your_field";
+	
+	mysqli_connect($hostname,$username, $password) or die ("html>script language='JavaScript'>alert('無法連線至資料庫！請稍後再重試一次。'),history.go(-1)/script>/html>");
+	mysqli_select_db($dbname);
+	
+	# 查看記錄是否存在
+	
+	$query = "SELECT * FROM $usertable";
+	
+	$result = mysqli_query($query);
+	
+	if($result){
+		while($row = mysqli_fetch_array($result)){
+			$name = $row["$yourfield"];
+			echo "Name: ".$name."br/>";
+		}
+	}
+?>
+
+```
 
 
