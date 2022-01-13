@@ -22,6 +22,14 @@
 
 ### [雜談 : 伺服器與流量 & 反向代理 & 網頁快取 & 微服物 & 容器化](Week12.md)
 
+### [PHP echo & print Statements](Week13.md)
+
+### [PHP Global Variables - Superglobals](Week14.md)
+
+### [加解密實作 &　dvm](Week15.md)
+
+### [PHP Error Handling　&　Open a Connection to MySQL](Week17.md)
+
 ***
 
 # 跟課程有關的補充資料們 _
