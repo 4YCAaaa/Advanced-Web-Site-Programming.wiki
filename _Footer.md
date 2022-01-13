@@ -48,6 +48,6 @@
 * [php＿w3schools](https://www.w3schools.com/php/)
 
 ***
-[網站類型](https://moredream.com.tw/%E4%BD%A0%E9%81%A9%E5%90%88%E4%BB%80%E9%BA%BC%E7%B6%B2%E7%AB%99%EF%BC%9F%E5%81%9A%E9%9B%BB%E5%95%86%E5%BF%85%E9%A0%88%E7%9F%A5%E9%81%93%E7%9A%843%E7%A8%AE%E7%B6%B2%E7%AB%99%E9%A1%9E%E5%9E%8B%EF%BC%81/)
-[https://www.pongo.com.tw/website/](龐果設計)
-[什麼是切版？切版練習的方式與工具](https://medium.com/%E9%BA%A5%E5%85%8B%E7%9A%84%E5%8D%8A%E8%B7%AF%E5%87%BA%E5%AE%B6%E7%AD%86%E8%A8%98/%E4%BB%80%E9%BA%BC%E6%98%AF%E5%88%87%E7%89%88-%E5%88%87%E7%89%88%E7%B7%B4%E7%BF%92%E7%9A%84%E6%96%B9%E5%BC%8F%E8%88%87%E5%B7%A5%E5%85%B7-7069b2dbf742)
+* [網站類型](https://moredream.com.tw/%E4%BD%A0%E9%81%A9%E5%90%88%E4%BB%80%E9%BA%BC%E7%B6%B2%E7%AB%99%EF%BC%9F%E5%81%9A%E9%9B%BB%E5%95%86%E5%BF%85%E9%A0%88%E7%9F%A5%E9%81%93%E7%9A%843%E7%A8%AE%E7%B6%B2%E7%AB%99%E9%A1%9E%E5%9E%8B%EF%BC%81/)
+* [https://www.pongo.com.tw/website/](龐果設計)
+* [什麼是切版？切版練習的方式與工具](https://medium.com/%E9%BA%A5%E5%85%8B%E7%9A%84%E5%8D%8A%E8%B7%AF%E5%87%BA%E5%AE%B6%E7%AD%86%E8%A8%98/%E4%BB%80%E9%BA%BC%E6%98%AF%E5%88%87%E7%89%88-%E5%88%87%E7%89%88%E7%B7%B4%E7%BF%92%E7%9A%84%E6%96%B9%E5%BC%8F%E8%88%87%E5%B7%A5%E5%85%B7-7069b2dbf742)
