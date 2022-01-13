@@ -26,7 +26,7 @@
 
 ### [PHP Global Variables - Superglobals](Week14.md)
 
-### [加解密實作 & dvm](Week15.md)
+### [前端加解密 & Hash & dvm](Week15.md)
 
 ### [PHP Error Handling & Open a Connection to MySQL](Week17.md)
 
