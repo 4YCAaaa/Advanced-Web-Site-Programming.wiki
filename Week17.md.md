@@ -50,7 +50,7 @@ echo 'Message: ' .$e->getMessage();
 <?php 
 class customException extends Exception 
 { 
-public function errorMessage() 
+  public function errorMessage() 
 {
 // 錯誤資訊 
 $errorMsg = '錯誤行號 '.$this->getLine().' in '.$this->getFile() .': <b>'.$this->getMessage().'</b> 不是一個合法的 E-Mail 位址'; return $errorMsg; 
@@ -84,6 +84,13 @@ echo $e->getMessage();
 ?>
 
 ```
+其他可閱讀補充資料:
+
+[PHP 完善的 Error / Exception 的捕獲與處理](https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/104912/)
+
+[PHP Error Handling](https://www.w3schools.com/php/php_error.asp)
+
+***
 
 
 
